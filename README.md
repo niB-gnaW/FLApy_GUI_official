@@ -4,8 +4,6 @@ FLApy GUI is the open-source desktop interface project for [FLApy](https://githu
 
 The GUI is intended to make the FLApy analysis workflow accessible through a desktop application while retaining the scientific methods and data concepts of the FLApy package.
 
-> **Development status:** This repository is being prepared for the GUI project. The application source, supported installation procedure, and release artifacts are not available here yet. This README describes the project and its intended workflow; it is not a claim that those features can currently be run from this repository.
-
 ## What FLApy analyzes
 
 - **Light availability (LAv):** light conditions at locations within a forest study area.
